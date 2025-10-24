@@ -9,6 +9,7 @@ body {
   padding: 0;
   background-color: black;
   min-height: 100vh;
+  overflow-x: hidden; /* Ajout de cette ligne */
 }
 
 .background-container {
