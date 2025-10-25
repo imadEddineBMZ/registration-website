@@ -9,6 +9,9 @@ const cinzel = Cinzel({
 export const metadata: Metadata = {
   title: "Dev Challenge",
   description: "",
+  icons: {
+    icon: "/MCWHITE.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

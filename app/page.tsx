@@ -5,7 +5,7 @@ export default function Home() {
       <div
         className="absolute top-0 left-0 w-full h-[6416px] background-container bg-black"
       ></div>
-      <div className="relative z-10 h-[6416px]">
+      <div className="relative z-10 h-[5650px]">
         <Page1 />
       </div>
     </div>

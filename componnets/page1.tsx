@@ -3,7 +3,7 @@ import Image from "next/image"
 const Page1 = () => {
   return (
     <section className="flex flex-col h-screen w-full">
-      <div className="w-full px-16 mt-[65px]">
+      <div className="w-full  lg:px-16 lg:mt-16 px-[20px] mt-[16px]">
         <Navbar />
       </div>
       <div className="flex flex-col items-center justify-center mt-20 gap-[15.4px]">
